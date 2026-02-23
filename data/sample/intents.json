@@ -1,0 +1,139 @@
+{
+  "intents": [
+    {
+      "label": "billing_inquiry",
+      "examples": [
+        "Why is my bill so high this month",
+        "I was charged twice for the same service",
+        "Can you explain the charges on my account",
+        "I need to update my payment method",
+        "When is my payment due",
+        "I want to dispute a charge on my bill",
+        "My autopay didn't go through",
+        "How much do I owe",
+        "I received a late fee but I paid on time",
+        "Can I get a payment extension"
+      ]
+    },
+    {
+      "label": "technical_support",
+      "examples": [
+        "My internet has been down since yesterday",
+        "The wifi keeps disconnecting every few minutes",
+        "My internet speed is extremely slow",
+        "I can't connect to the network",
+        "My router lights are blinking red",
+        "Streaming keeps buffering on all devices",
+        "Internet drops out every evening",
+        "Speed test shows much slower than my plan",
+        "No internet connection after power outage",
+        "Wifi signal is weak in my bedroom"
+      ]
+    },
+    {
+      "label": "plan_change",
+      "examples": [
+        "I want to upgrade my data plan",
+        "Can I switch to the unlimited package",
+        "What plans do you have available",
+        "I want to downgrade my service to save money",
+        "How do I change my current plan",
+        "I need more data on my plan",
+        "What is the difference between your tier packages",
+        "Can I add international calling to my plan",
+        "I want to switch from prepaid to postpaid",
+        "Do you have any family bundle plans"
+      ]
+    },
+    {
+      "label": "cancellation",
+      "examples": [
+        "I want to cancel my service immediately",
+        "How do I terminate my account",
+        "I need to disconnect my service",
+        "Cancel my subscription effective today",
+        "I am switching to another provider",
+        "Please close my account",
+        "I no longer need this service",
+        "What is the cancellation process",
+        "Are there any early termination fees",
+        "I want to stop my service at end of month"
+      ]
+    },
+    {
+      "label": "new_service",
+      "examples": [
+        "I want to sign up for internet service",
+        "How do I start a new account",
+        "I just moved and need to set up service",
+        "Can I add TV to my existing plan",
+        "I want to order a new phone line",
+        "What do I need to activate new service",
+        "I want to subscribe to your premium package",
+        "How long does installation take",
+        "Do you service my area",
+        "I want to get your home security system"
+      ]
+    },
+    {
+      "label": "network_issue",
+      "examples": [
+        "There is no signal in my area",
+        "Is there a network outage in downtown",
+        "My calls keep getting dropped",
+        "I have zero bars at my house",
+        "The network has been down all morning",
+        "Coverage is terrible at my workplace",
+        "Are you doing maintenance on the tower near me",
+        "I can't make calls or send texts",
+        "The network is very congested during peak hours",
+        "When will the outage be fixed"
+      ]
+    },
+    {
+      "label": "device_support",
+      "examples": [
+        "My phone screen is cracked",
+        "The battery drains too fast",
+        "My phone keeps freezing and restarting",
+        "How do I transfer data to my new phone",
+        "The charger port is broken",
+        "Can I get a replacement device",
+        "My phone wont turn on",
+        "How do I update the software on my device",
+        "The camera on my phone stopped working",
+        "I need help setting up my new phone"
+      ]
+    },
+    {
+      "label": "general_inquiry",
+      "examples": [
+        "What are your store hours",
+        "Where is the nearest store location",
+        "How do I reach customer service",
+        "What is your return policy",
+        "Can you tell me about your company",
+        "I have a general question about my account",
+        "How do I log into my online account",
+        "What promotions are currently available",
+        "Do you offer military discounts",
+        "I need help understanding my options"
+      ]
+    },
+    {
+      "label": "complaint",
+      "examples": [
+        "This is the worst service I have ever had",
+        "I am extremely frustrated with your company",
+        "I want to speak to a manager right now",
+        "Your service is absolutely terrible",
+        "I have called five times and nobody helps me",
+        "This is unacceptable and I want it escalated",
+        "I am going to report you to the BBB",
+        "Your customer service is a joke",
+        "I have been waiting on hold for an hour",
+        "I want to file a formal complaint"
+      ]
+    }
+  ]
+}

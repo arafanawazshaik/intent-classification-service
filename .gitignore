@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+models/saved/*.h5
+models/saved/distilbert_intent_classifier/pytorch_model.bin
+data/train.jsonl
+data/test.jsonl
+.pytest_cache/
+*.egg-info/
+.vscode/
+*.log
